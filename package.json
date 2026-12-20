@@ -7,7 +7,7 @@
     "start": "next start",
     "build": "next build",
     "test:serve": "TESTING_MODE=true PORT=3000 next start",
-    "test": "node --test scripts/"
+    "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
